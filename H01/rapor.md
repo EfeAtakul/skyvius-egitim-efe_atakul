@@ -7,3 +7,5 @@
 - ESC:Motorları uçuş kartından aldığı verilere göre istenen hızda döndürür.(B4)
 - Motor/Pervane:İtki sağlayarak dronu havalandırır. (B3)
 - Görev Bilgisayarı: Görüntü işleme , yapay zeka algoritma çalıştırma gibi ağır görevleri drone üstünde gerçekleştirir. (B5)
+- Kamera: Aldığı görüntüyü görüntü işleme ve hedef tespiti için Yardımcı Bilgisayara gönderir.
+- Yer Bilgisayarı: Telemetri üzerinden drone durum izleme ve uçuş modu değişimi gibi görevler yapılır. 
