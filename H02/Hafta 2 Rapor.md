@@ -14,8 +14,12 @@
 
 |MOD|Ne Yapar|Gerek Konum Bilgisi + Kaynak|
 |-|-|-|
-|Ardupilot Loiter Mode:|Kumanda çubukları ortadayken aracı bulunduğu noktada ve irtifada sabit tutar. .Kumanda çubukları bırakılınca araç yavaşlayarak durur.| GPS + Pusula + Barometre + IMU gerekli. <br />https://ardupilot.org/copter/docs/loiter-mode.html|
+|Ardupilot Loiter Mode:|Kumanda çubukları ortadayken aracı bulunduğu noktada ve irtifada sabit tutar. .Kumanda çubukları bırakılınca araç yavaşlayarak durur.|GPS + Pusula + Barometre + IMU gerekli. <br />https://ardupilot.org/copter/docs/loiter-mode.html|
 |PX4 Position Mode:|Aynı şekilde çubukları bırakıldığında araç aynı nokta ve yönde sabit durur. Kollar bırakıldığında araç aktif fren yapar.|3B konum bilgisi (Gps şart değil) + Barometre + IMU.<br />https://docs.px4.io/main/en/flight\_modes\_mc/position|
 
 
+
+
+
+&#x20;- Seçmeli Görev: Normalde çalışan takeoff ve position komutu GPS tam sağlanamamışken otopilot tarafından reddedilir. 
 
