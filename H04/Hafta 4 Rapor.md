@@ -1,0 +1,5 @@
+-  Waypoint Sayısı: 2
+-  İrtifa Referansı: Relative
+-  Gözlenen Sonuç: Araç belirlenen rotayı çizip iniş yaparak görevi bitirdi.
+-  Geofence Yeri: Uçuş planı kısmında, plan sekmesinin altındaki fence kısmı.
+-  Failsafe Ayar Yeri: Vehicle Configuration kısmında Failsafes sekmesi.
